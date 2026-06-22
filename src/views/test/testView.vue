@@ -1,0 +1,12 @@
+<script setup lang="ts">
+
+</script>
+
+<template>
+  <p>testView:
+    <router-link class="router-link" to="/">Home</router-link>
+  </p>
+</template>
+
+<style scoped lang="scss">
+</style>
